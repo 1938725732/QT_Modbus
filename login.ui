@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Login</class>
+ <widget class="QDialog" name="Login">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>813</width>
+    <height>510</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>工业设备监测与控制系统</string>
+  </property>
+  <property name="windowIcon">
+   <iconset theme="l"/>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* 主窗口（登录对话框）背景 */
+QDialog#Login {
+    background-color: #2c3e50;
+    background-repeat: repeat;
+}
+
+/* 标题标签样式 */
+QLabel#label {
+    color: #ecf0f1;
+    font: bold 18px &quot;微软雅黑&quot;;
+    padding: 20px 0;
+}
+
+/* 普通标签（工号/密码） */
+QLabel#label_2, QLabel#label_3 {
+    color: #bdc3c7;
+    font: 14px &quot;Consolas&quot;;
+    min-width: 60px;
+}
+
+/* 输入框样式 */
+QLineEdit {
+    background-color: #34495e;
+    border: 2px solid #7f8c8d;
+    color: #ecf0f1;
+    font: 14px &quot;Consolas&quot;;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+QLineEdit:focus {
+    border-color: #3498db;
+    background-color: #2c3e50;
+}
+QLineEdit:hover {
+    border-color: #95a5a6;
+}
+
+/* 登录按钮样式 */
+QPushButton#pushButton {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    font: bold 14px &quot;微软雅黑&quot;;
+    padding: 8px 30px;
+    border-radius: 4px;
+    min-width: 100px;
+}
+QPushButton#pushButton:hover {
+    background-color: #c0392b;
+}
+QPushButton#pushButton:pressed {
+    background-color: #a52a2a;
+    padding-left: 10px;
+    padding-top: 9px;
+}</string>
+  </property>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>280</x>
+     <y>40</y>
+     <width>300</width>
+     <height>100</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QLabel#label {
+    color: #ecf0f1;
+    font: bold 18px &quot;微软雅黑&quot;;
+    padding: 20px 0;
+}</string>
+   </property>
+   <property name="text">
+    <string>工业设备监测与控制系统</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="ok">
+   <property name="geometry">
+    <rect>
+     <x>290</x>
+     <y>360</y>
+     <width>180</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QPushButton[text=&quot;登录&quot;] {
+    background-color: #e74c3c;
+    border: none;
+    color: white;
+    font: bold 16px &quot;Microsoft YaHei&quot;;
+    padding: 10px 40px;
+    border-radius: 4px;
+}
+QPushButton[text=&quot;登录&quot;]:hover {
+    background-color: #c0392b;
+}
+QPushButton[text=&quot;登录&quot;]:pressed {
+    background-color: #a52a2a;
+}</string>
+   </property>
+   <property name="text">
+    <string>登录</string>
+   </property>
+  </widget>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>250</x>
+     <y>150</y>
+     <width>241</width>
+     <height>171</height>
+    </rect>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout">
+      <item>
+       <widget class="QLabel" name="label_2">
+        <property name="styleSheet">
+         <string notr="true">  color: #bdc3c7;
+    font: 16px &quot;Consolas&quot;;
+    min-width: 70px;</string>
+        </property>
+        <property name="text">
+         <string>工号:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="idEdit">
+        <property name="styleSheet">
+         <string notr="true">
+/* 输入框样式 */
+QLineEdit {
+    background-color: #34495e;
+    border: 2px solid #7f8c8d;
+    color: #ecf0f1;
+    font: 14px &quot;Consolas&quot;;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+QLineEdit:focus {
+    border-color: #3498db;
+    background-color: #2c3e50;
+}
+QLineEdit:hover {
+    border-color: #95a5a6;
+}</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <layout class="QHBoxLayout" name="horizontalLayout_2">
+      <item>
+       <widget class="QLabel" name="label_3">
+        <property name="styleSheet">
+         <string notr="true">  color: #bdc3c7;
+    font: 16px &quot;Consolas&quot;;
+    min-width: 70px;</string>
+        </property>
+        <property name="text">
+         <string>密码:</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="psdEdit">
+        <property name="styleSheet">
+         <string notr="true">
+/* 输入框样式 */
+QLineEdit {
+    background-color: #34495e;
+    border: 2px solid #7f8c8d;
+    color: #ecf0f1;
+    font: 14px &quot;Consolas&quot;;
+    padding: 6px 8px;
+    border-radius: 4px;
+}
+QLineEdit:focus {
+    border-color: #3498db;
+    background-color: #2c3e50;
+}
+QLineEdit:hover {
+    border-color: #95a5a6;
+}</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

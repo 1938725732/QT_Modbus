@@ -1,0 +1,24 @@
+# Qt/C++ 通用忽略规则
+build/
+*.o
+*.obj
+*.exe
+*.user
+*.autosave
+
+# CMake 生成文件
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Qt 特定文件
+*.pro.user
+*.qmake.stash
+moc_*.cpp
+ui_*.h
+qrc_*.cpp
+
+# 日志和临时文件
+*.log
+*.tmp
